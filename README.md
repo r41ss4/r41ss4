@@ -1,6 +1,8 @@
 <h1 align="center">Hi, I'm Xian 🔷</h1>
 
-<p align="left"> I am a Data Researcher with a focus on international finance and services. Most of my experience is in fintechs and financial corporations. I am currently focus on transitioning in data engineering, while building real-world data pipelines in my current job.</p>
+<p align="left"> I am a Data Analyst with a focus on international finance and services. Most of my experience is in fintechs and financial corporations. I am currently focus on transitioning in data engineering, while building real-world data pipelines in my current job.</p>
+
+- 🔭 I have finish my bachelor in **[Internal Studies at Universidad ORT, Uruguay](https://facs.ort.edu.uy/licenciatura-en-estudios-internacionales?utm_source=search&utm_medium=cpc&utm_source=google&utm_medium=cpc&utm_campaign=SEARCH_2407_LI_Licenciatura-en-Estudios-Internacionales&utm_adgroup=LI_Licenciatura-en-Estudios-Internacionales&utm_content=LI&utm_term=negocios%20internacionales&matchtype=b&campaignid=21467354527&adgroupid=166317355404&creativeid=717591083905&device=c&network=g&placement=&loc_physical_ms=9211611&loc_interest_ms=&gad_source=1&gad_campaignid=21467354527&gbraid=0AAAAADQufZdrCkdMmQn_Yg5CApHHLDmBn&gclid=Cj0KCQjwteTUBhD4ARIsAEYjs3o7rke5Se--KMxz1ExtMaR4w0mNWOv0tx4zo1DZyAGzA8y_Sy0fCrQaAl6XEALw_wcB)**
 
 - 🔭 I’m currently finishing **[MSc in International Management in Data Analytics](https://www.rennes-sb.com/programmes/postgraduate/discover-masters/master-of-science-in-international-management/)**
 
@@ -53,7 +55,6 @@
 
 <div align="center">
 
-![Top Langs](https://github-readme-stats.vercel.app/api?username=r41ss4&theme=aura&show_icons=true)
 [![GitHub Streak](https://streak-stats.demolab.com/?user=r41ss4&theme=aura)](https://git.io/streak-stats)        
 
 
