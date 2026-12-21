@@ -1,10 +1,5 @@
-<h1 align="left">
-  Hi, I'm Xian 🔷
-  <br>
-  <span style="font-size: 16px; font-weight: normal;">
-    Data Analyst | Python, SQL & Data Workflows
-  </span>
-</h1>
+# Hi, I'm Xian 🔷
+*Data Analyst | Python, SQL | Data Processing, Automation & Pipelines | Financial Services*
 
 ## About me
 I am a Data Analyst with a backgorund in international finance and services. My work and technical studies are mainly about using programming and data tools to solve analytical problems, automate processes and build structured data workflows. 
