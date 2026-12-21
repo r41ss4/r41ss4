@@ -1,56 +1,75 @@
-<h1 align="center">Hi, I'm Xian 🔷</h1>
+<h1 align="left">
+  Hi, I'm Xian 🔷
+  <br>
+  <span style="font-size: 16px; font-weight: normal;">
+    Data Analyst | Python, SQL & Data Workflows
+  </span>
+</h1>
 
-<p align="left"> I am a Data Analyst with a focus on international finance and services. Most of my experience is in fintechs and financial corporations. I am currently focus on transitioning in data engineering, while building real-world data pipelines in my current job.</p>
+## About me
+I am a Data Analyst with a backgorund in international finance and services. My work and technical studies are mainly about using programming and data tools to solve analytical problems, automate processes and build structured data workflows. 
 
-- 🔭 I have finish my bachelor in **[Internal Studies at Universidad ORT, Uruguay](https://facs.ort.edu.uy/licenciatura-en-estudios-internacionales?utm_source=search&utm_medium=cpc&utm_source=google&utm_medium=cpc&utm_campaign=SEARCH_2407_LI_Licenciatura-en-Estudios-Internacionales&utm_adgroup=LI_Licenciatura-en-Estudios-Internacionales&utm_content=LI&utm_term=negocios%20internacionales&matchtype=b&campaignid=21467354527&adgroupid=166317355404&creativeid=717591083905&device=c&network=g&placement=&loc_physical_ms=9211611&loc_interest_ms=&gad_source=1&gad_campaignid=21467354527&gbraid=0AAAAADQufZdrCkdMmQn_Yg5CApHHLDmBn&gclid=Cj0KCQjwteTUBhD4ARIsAEYjs3o7rke5Se--KMxz1ExtMaR4w0mNWOv0tx4zo1DZyAGzA8y_Sy0fCrQaAl6XEALw_wcB)**
+I am currently interested on transitioning in data engineering, while building real-world data pipelines in my current job. A few highlights about me are that: 
 
-- 🔭 I’m currently finishing **[MSc in International Management in Data Analytics](https://www.rennes-sb.com/programmes/postgraduate/discover-masters/master-of-science-in-international-management/)**
 
-- 🤝 I’m currently a **Senior Researcher in Research & Innovation Center in [WTW](https://careers.wtwco.com/experienced-professionals-health-wealth-career)**
+- 💻 I’m currently a **Senior Researcher in Research & Innovation Center in [WTW](https://careers.wtwco.com/experienced-professionals-health-wealth-career)**
 
-- 🌱 I’m working on **Data Pipeline Design**
+- 📚 I have a bachelor in **[International Studies at Universidad ORT, Uruguay](https://facs.ort.edu.uy/licenciatura-en-estudios-internacionales?utm_source=search&utm_medium=cpc&utm_source=google&utm_medium=cpc&utm_campaign=SEARCH_2407_LI_Licenciatura-en-Estudios-Internacionales&utm_adgroup=LI_Licenciatura-en-Estudios-Internacionales&utm_content=LI&utm_term=negocios%20internacionales&matchtype=b&campaignid=21467354527&adgroupid=166317355404&creativeid=717591083905&device=c&network=g&placement=&loc_physical_ms=9211611&loc_interest_ms=&gad_source=1&gad_campaignid=21467354527&gbraid=0AAAAADQufZdrCkdMmQn_Yg5CApHHLDmBn&gclid=Cj0KCQjwteTUBhD4ARIsAEYjs3o7rke5Se--KMxz1ExtMaR4w0mNWOv0tx4zo1DZyAGzA8y_Sy0fCrQaAl6XEALw_wcB)** and I'm currently finishing **[MSc in International Management in Data Analytics](https://www.rennes-sb.com/programmes/postgraduate/discover-masters/master-of-science-in-international-management/)**
 
-- 💬 I can speak fluently **English and Spanish**
+- 👾 I’m working on **Data Pipeline Design**, **Claude Application** and **Python Automation** 
+
+- 💬 I can fluently speak **English and Spanish**
 
 - 📫 Reach me via email to **xian.h.a@hotmail.com**
 
-- 📄 Know about my experiences in fintechs, PwC and WTW in **[my profile](https://www.linkedin.com/in/xianha/)**
+- 📄 Know about my experiences in fintechs, PwC and WTW in **[my LinkedIn profile](https://www.linkedin.com/in/xianha/)**
+
 
 ---
+
+<h3 align="left"> Technical Stack </h3>
+
+**Programming & Data Analysis**
+
+![Python](https://img.shields.io/badge/Python-3776AB?style=flat&logo=python&logoColor=white)
+![SQL](https://img.shields.io/badge/SQL-4479A1?style=flat&logo=postgresql&logoColor=white)
+![R](https://img.shields.io/badge/R-276DC3?style=flat&logo=r&logoColor=white)
+
+**Databases & Data Processing**
+
+![MySQL](https://img.shields.io/badge/MySQL-4479A1?style=flat&logo=mysql&logoColor=white)
+![DuckDB](https://img.shields.io/badge/DuckDB-FFF000?style=flat&logo=duckdb&logoColor=black)
+![Parquet](https://img.shields.io/badge/Apache_Parquet-50ABF1?style=flat)
+
+**Development & Analytical Tools**
+
+![Git](https://img.shields.io/badge/Git-F05032?style=flat&logo=git&logoColor=white)
+![VS Code](https://img.shields.io/badge/VS_Code-007ACC?style=flat&logo=visualstudiocode&logoColor=white)
+![Excel](https://img.shields.io/badge/Excel-217346?style=flat&logo=microsoftexcel&logoColor=white)
+![Power BI](https://img.shields.io/badge/Power_BI-F2C811?style=flat&logo=powerbi&logoColor=black)
+
+**AI & Automation**
+
+![Claude](https://img.shields.io/badge/Claude_Code-D97757?style=flat&logo=claude&logoColor=white)
+![GitHub Copilot](https://img.shields.io/badge/GitHub_Copilot-000000?style=flat&logo=githubcopilot&logoColor=white)
+![Microsoft Copilot Studio](https://img.shields.io/badge/Copilot_Studio-742774?style=flat)
+
+
+---
+
 <h3 align="left"> My Projects </h3>
 
-- 💳 **[Xiso (Refactored): Payment application database using MySQL](https://github.com/r41ss4/xisov2)**
-- 📄 **[Sephora, Clustering & Sentimental Analysis: Team collaboration using Python](https://github.com/r41ss4/rennes_ds)**
-- 📚 **[R Studio and Descriptive Analysis](https://www.github.com/r41ss4/r_stat_ort)**
-- 🛩️ **[Aviation: Team Collaboration using Python](https://github.com/r41ss4/rennes_da)**
+| Project | Description | Technologies |
+|---|---|---|
+| [Xiso – Payment Application Database](https://github.com/r41ss4/xisov2) | Relational database design and payment application development. | MySQL in Fintech Database |
+| [Sephora – Clustering & Sentiment Analysis](https://github.com/r41ss4/rennes_ds) | Collaborative data analysis and machine learning project. | Python and Visualization |
+| [R Statistical Analysis](https://github.com/r41ss4/r_stat_ort) | Statistical and descriptive data analysis. | R Analysis and Data Visualization|
+| [Aviation Data Analysis](https://github.com/r41ss4/rennes_da) | Collaborative analytical project using Python. | Python and Decision Making |
 
-
----
-<h3 align="left"> Current Focus </h3> 
-
-- Designing and building data pipelines
-- Working with structured and semi-structured financial data
-- Improving Python and PostgreSQL skills
----
-
-<h3 align="left"> Languages and Tools </h3>
- <div align="left"> <img src="https://img.shields.io/badge/MySQL-4479A1?logo=mysql&logoColor=fff" alt="mysql" /> <img src="https://img.shields.io/badge/Google_Sheets_%2F_Excel-34A853?style=plastic&logo=googlesheets&logoColor=white" alt="excel" /> <img src="https://img.shields.io/badge/R_Studio-276DC3?logo=r" alt="R" /> <img src="https://img.shields.io/badge/Git-%23F05033.svg?style=plastic&logo=git&logoColor=white" alt="Git badge"/> <img src="https://img.shields.io/badge/Python-3776AB?style=plastic&logo=python&logoColor=fff" alt="Python"/> </p align="left">
-
-### Languages
-- Python
-- R
-
-### Databases
-- SQL (MySQL)
-
-
-### Tools
-- Git
-- Excel / Google Sheets
-- PowerBI
 
 
 ---
+
 <h3 align="left">My GitHub Stats <img align="left" src="https://upload.wikimedia.org/wikipedia/commons/a/ae/Github-desktop-logo-symbol.svg" alt="logo" height="50" width="50" /></h3>
 
 <div align="center">
